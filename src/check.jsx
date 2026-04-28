@@ -124,7 +124,7 @@ export default function Check() {
       {/* صورة اللعبة */}
       <img
         src={game.img}
-        alt={game.name || "game image} 
+        
         style={{ width: "380px", borderRadius: "12px" }}
       />
 
